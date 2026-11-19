@@ -63,9 +63,96 @@
     </header>
 
     <main class="content">
-      <section id="reservation"></section>
-    </main>
+  <section class="reservation" id="reservation">
+    <h2 class="reservation__title">Reserva una mesa</h2>
 
-    <footer class="footer" id="contacts"></footer>
+    <form class="reservation__form">
+      <label for="name" class="reservation__label">Nombre *</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        class="reservation__input"
+        placeholder="Nombre Apellido"
+        required
+      />
+
+      <label for="guests" class="reservation__label">
+        Número de comensales *
+      </label>
+      <input
+        type="number"
+        id="guests"
+        name="guests"
+        class="reservation__input"
+        min="1"
+        max="8"
+        placeholder="1-8"
+        required
+      />
+
+      <label for="date" class="reservation__label">Fecha y hora *</label>
+      <input
+        type="datetime-local"
+        id="date"
+        name="date"
+        class="reservation__input"
+        required
+      />
+
+      <label for="email" class="reservation__label">
+        Tu correo electrónico *
+      </label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        class="reservation__input"
+        placeholder="correo@ejemplo.com"
+        required
+      />
+
+      <button type="submit" class="reservation__button">
+        Reservar una mesa
+      </button>
+
+      <label class="reservation__checkbox">
+        <input type="checkbox" required />
+        Acepto los términos de uso
+      </label>
+    </form>
+  </section>
+</main>
+
+    <footer class="footer" id="contacts">
+  <div class="footer__content">
+    <img
+      src="./images/sunny_woods_logo.png"
+      alt="Logotipo de Sunny Woods"
+      class="footer__logo"
+    />
+
+    <div class="footer__social">
+      <h3 class="footer__social-heading">Redes sociales</h3>
+
+      <ul class="footer__social-links">
+        <li>
+          <a href="https://www.facebook.com/" class="footer__social-link">
+            Facebook
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/" class="footer__social-link">
+            Instagram
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="footer__copyright">
+    © 2026 Sunny Woods
+  </p>
+</footer>
   </body>
 </html>
